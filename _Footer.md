@@ -13,4 +13,4 @@
 
 `println (myNum) println (myDoubleNum) println (myLetter) println (myBoolean) println (myText) }`
 
-##4 - Operadores matemáticos Kotlin
+## 4 - Operadores matemáticos Kotlin
