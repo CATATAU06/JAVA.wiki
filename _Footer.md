@@ -14,3 +14,5 @@
 `println (myNum) println (myDoubleNum) println (myLetter) println (myBoolean) println (myText) }`
 
 ## 4 - Operadores matemáticos Kotlin
+
+## 5 - Condição if else kotlin
