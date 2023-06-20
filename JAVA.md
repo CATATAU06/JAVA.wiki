@@ -11,7 +11,8 @@ O professor solicitou, para a aula, que fosse realizada um trabalho de pesquisa 
 
 ### Aula 2 (23/05/2023)
 Estrutura do Código
-A estrutura de código Java é bastante verbosa. Sua estrutura necessita da definição de um método principal, o qual não é necessário em linguagens modernas como Python.
+A estrutura de código Java é bastante verbosa.
+ Sua estrutura necessita da definição de um método principal, o qual não é necessário em linguagens modernas como Python.
 
 public class HelloWorld {
      public static void main(string[] args) {
